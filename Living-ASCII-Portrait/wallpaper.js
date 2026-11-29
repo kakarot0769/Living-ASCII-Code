@@ -12,7 +12,6 @@
   const R_FACE  = 2;
   const R_EYE_L = 3;
   const R_EYE_R = 4;
-  const R_BINDI = 5;
   const R_HAND  = 6;
   const R_BODY  = 7;
 
